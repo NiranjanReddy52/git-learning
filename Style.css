@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.image{
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    background-repeat: auto;
+    /* The is a background image creating */
+    background-image: url('WhatsApp\ Image\ 2026-02-17\ at\ 2.46.11\ PM.jpeg');
+    position: fixed;
+}
+h1{
+    color: rgb(246, 121, 5);
+    font-size: 80px;
+    margin: 20px 0px 10px 150px ;
+}
+.headlains{
+    color: white;
+    margin: 100px 10px 10px 0px;
+    font-size: 35px;
+    
+}
+.Details{
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+.inputFunction{
+    width: 500px;
+    height: 80px;
+    margin: 50px 0px 10px 200px;
+    background-color: rgb(56, 70, 86);
+    border: 4px solid rgb(229, 119, 79);
+    border-radius: 8px;
+    font-size: 30px;
+    color: white;
+}
+.search{
+    width: 200px;
+    height: 85px;
+    margin: 50px 0px 10px 0;
+    font-size: 30px;
+    background-color: rgb(233, 97, 48);
+    border: 6px solid rgb(229, 119, 79);
+    border-radius: 8px;
+}
+h2{
+    color: white;
+    font-size: 120px;
+}
+.container{
+    margin: 170px 30px 10px 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+h3{
+    font-size: 150px;
+    color: rgb(230, 91, 40);
+}
+h4{
+    font-size: 100px;
+    color: white;
+}
+.paragraph{
+    color: rgb(202, 191, 191);
+    font-size: 40px;
+    margin: 20px 0px 10px 0px;
+}
+.join-us{
+    width: 300px;
+    height: 80px;
+    font-size: 40px;
+    padding: 10px 20px 10px 20px;
+    color: black;
+    border-radius: 20px;
+    background-color: rgb(241, 89, 33);
+    margin: 50px 10px 10px 0px;
+}
+.sheet-container{
+    background-color: black;
+    margin-left: 600px;
+    margin-right: 180px;
+    border-radius: 20px;
+}
+.titles{
+    margin: 120px 30px 10px 0px;
+}
+.Login-here{
+    border-radius: 15px;
+    margin: 50px 80px 10px 80px;
+    width: 550px;
+    height: 90px;
+    font-size: 50px;
+    color: orange;
+}
+.userDetails{
+    margin: 30px 60px 10px 70px;
+    width: 550px;
+    height: 90px;
+    font-size: 40px;
+    border: none;
+    border-bottom: 5px solid rgb(237, 100, 51);
+    background-color: black;
+    color: white;
+    
+    
+}
+.Login-here2{
+    border-radius: 15px;
+    margin: 50px 80px 10px 80px;
+    width: 550px;
+    height: 90px;
+    font-size: 50px;
+    color: black;
+    background-color: rgb(235, 96, 45);
+}
+.sign-up{
+    color: white;
+    margin: 30px 10px 10px 120px;
+    font-size: 50px;
+}
+.sign-Up{
+    color: white;
+    margin: 0px 10px 10px 250px;
+    font-size: 45px;
+}
+.Sign-Up{
+    color: white;
+    margin: 40px 10px 10px 280px;
+    font-size: 35px;
+}
+img{
+    margin: 20px 10px 20px 40px;
+}
